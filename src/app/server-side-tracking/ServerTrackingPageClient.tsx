@@ -69,7 +69,6 @@ const comparisonRows = [
 const impactStats = [
   { value: '30%', label: 'Better Attribution Accuracy', desc: 'Recapture lost sales conversion data.' },
   { value: '2x', label: 'Higher Revenue per Ad', desc: 'Optimize ad delivery algorithms with rich signals.' },
-  { value: 'Forrester', label: '85% of Marketers Say', desc: 'First-party data is critical to delivering personalized experiences.' },
   { value: '3x', label: 'More Efficient Targeting', desc: 'Build sharper lookalike lists with verified inputs.' },
   { value: '90%', label: 'Improved Compliance', desc: 'Enforce user consent policy directly on host server.' }
 ];
@@ -175,12 +174,12 @@ export default function ServerTrackingPageClient() {
         <div className="absolute -top-40 right-0 w-[600px] h-[600px] bg-indigo-500/5 rounded-full blur-[140px] pointer-events-none" />
         
         <div className="container-custom relative z-10">
-          <div className="max-w-4xl text-left">
+          <div className="max-w-5xl text-left">
             <div className="mb-6">
               <Badge color="violet"><Server size={12} className="inline mr-1.5" /> Server-Side Tracking</Badge>
             </div>
             
-            <h1 className="font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl text-[#191919] mb-6 leading-[1.05] tracking-tight">
+            <h1 className="font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl text-[#191919] mb-6 leading-[1.05] tracking-tight lg:whitespace-nowrap">
               Stop losing 40% of your data.
             </h1>
             
@@ -201,7 +200,7 @@ export default function ServerTrackingPageClient() {
       </section>
 
       {/* 2. CLIENT-SIDE VS SERVER-SIDE COMPARISON */}
-      <section className="section-padding bg-white relative">
+      <section className="section-padding bg-[#F7F5F0] relative">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
@@ -219,7 +218,7 @@ export default function ServerTrackingPageClient() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
             
             {/* Client-Side */}
-            <div className="bg-[#F7F5F0] rounded-3xl border border-black/5 p-6 sm:p-8 text-left relative flex flex-col justify-between">
+            <div className="bg-white rounded-3xl border border-black/5 p-6 sm:p-8 text-left relative flex flex-col justify-between">
               <div>
                 <div className="flex items-center gap-2 mb-4">
                   <span className="text-lg">👁️</span>
@@ -267,7 +266,7 @@ export default function ServerTrackingPageClient() {
                   <div className="col-span-4">Server-Side</div>
                 </div>
                 
-                <div className="divide-y divide-black/5 bg-[#F7F5F0]">
+                <div className="divide-y divide-black/5 bg-white">
                   {comparisonRows.map((row) => (
                     <div key={row.aspect} className="p-4 grid grid-cols-12 gap-4 text-left font-sans text-xs sm:text-sm items-center hover:bg-slate-50 transition-colors">
                       <div className="col-span-4 font-bold text-[#191919]">{row.aspect}</div>
@@ -296,34 +295,21 @@ export default function ServerTrackingPageClient() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 mb-12 max-w-6xl mx-auto text-center">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 max-w-6xl mx-auto text-center">
             {impactStats.map((stat, idx) => (
               <div
                 key={stat.label}
                 className="bg-white rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col justify-center items-center min-h-[160px]"
               >
-                {stat.value === 'Forrester' ? (
-                  <div className="flex flex-col justify-center items-center h-full">
-                    <p className="text-xs sm:text-sm text-slate-700 italic font-sans leading-relaxed mb-3">
-                      "85% of marketers say first-party data is critical to delivering personalized experiences."
-                    </p>
-                    <span className="text-[10px] sm:text-xs text-slate-500 font-bold font-sans uppercase tracking-wider">
-                      — Forrester
-                    </span>
-                  </div>
-                ) : (
-                  <>
-                    <div className="font-sans font-extrabold text-3xl sm:text-4xl text-[#191919] mb-2">
-                      {stat.value}
-                    </div>
-                    <div className="font-sans font-bold text-xs sm:text-sm text-[#191919] mb-1.5">
-                      {stat.label}
-                    </div>
-                    <div className="text-[10px] sm:text-xs text-slate-500 font-sans leading-relaxed">
-                      {stat.desc}
-                    </div>
-                  </>
-                )}
+                <div className="font-sans font-extrabold text-3xl sm:text-4xl text-[#191919] mb-2">
+                  {stat.value}
+                </div>
+                <div className="font-sans font-bold text-xs sm:text-sm text-[#191919] mb-1.5">
+                  {stat.label}
+                </div>
+                <div className="text-[10px] sm:text-xs text-slate-500 font-sans leading-relaxed">
+                  {stat.desc}
+                </div>
               </div>
             ))}
           </div>
@@ -337,7 +323,7 @@ export default function ServerTrackingPageClient() {
       </section>
 
       {/* 4. WHY YOU SHOULD HIRE A PRO */}
-      <section className="section-padding bg-white text-[#191919] relative">
+      <section className="section-padding bg-[#F7F5F0] text-[#191919] relative">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -356,7 +342,7 @@ export default function ServerTrackingPageClient() {
               return (
                 <div
                   key={reason.title}
-                  className="bg-[#F7F5F0] border border-black/5 rounded-2xl p-5 hover:shadow-md transition-all duration-300 flex flex-col justify-between w-[280px] sm:w-auto flex-shrink-0 sm:flex-shrink snap-start group"
+                  className="bg-white border border-black/5 rounded-2xl p-5 hover:shadow-md transition-all duration-300 flex flex-col justify-between w-[280px] sm:w-auto flex-shrink-0 sm:flex-shrink snap-start group"
                 >
                   <div>
                     <div className="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">

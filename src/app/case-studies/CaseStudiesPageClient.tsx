@@ -205,7 +205,7 @@ export default function CaseStudiesPageClient() {
       </section>
 
       {/* 3. CONSISTENT TRACK RECORD SECTION */}
-      <section className="section-padding bg-white relative">
+      <section className="section-padding bg-[#F7F5F0] relative">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
@@ -230,7 +230,7 @@ export default function CaseStudiesPageClient() {
               return (
                 <div 
                   key={metric.label}
-                  className="bg-[#F7F5F0] rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col justify-center items-center"
+                  className="bg-white rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col justify-center items-center"
                 >
                   <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-indigo-600 mb-3">
                     <IconComp size={18} />

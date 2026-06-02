@@ -39,7 +39,7 @@ export default function ContactPageClient() {
         <div className="absolute inset-0 grid-bg opacity-30" />
 
         <div className="container-custom relative z-10">
-          <motion.div variants={containerVariants} initial="hidden" animate="visible" className="max-w-4xl">
+          <motion.div variants={containerVariants} initial="hidden" animate="visible" className="max-w-4xl mx-auto text-center flex flex-col items-center">
             <motion.div variants={itemVariants} className="mb-6">
               <Badge color="cyan">Let's Talk Growth</Badge>
             </motion.div>
@@ -87,12 +87,12 @@ export default function ContactPageClient() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                       <div>
                         <label className="block text-xs font-semibold text-[#565656] mb-2 uppercase tracking-wide font-sans">Your Name *</label>
-                        <input type="text" required placeholder="John Smith" value={form.name}
+                        <input type="text" required placeholder="Aarav Sharma" value={form.name}
                           onChange={e => setForm({ ...form, name: e.target.value })} className={inputClass} />
                       </div>
                       <div>
                         <label className="block text-xs font-semibold text-[#565656] mb-2 uppercase tracking-wide font-sans">Email *</label>
-                        <input type="email" required placeholder="john@company.com" value={form.email}
+                        <input type="email" required placeholder="aarav@company.com" value={form.email}
                           onChange={e => setForm({ ...form, email: e.target.value })} className={inputClass} />
                       </div>
                     </div>

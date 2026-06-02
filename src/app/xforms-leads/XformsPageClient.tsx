@@ -219,7 +219,7 @@ export default function XformsPageClient() {
       </section>
 
       {/* 2. WHY XFORMS STATS GRID */}
-      <section className="section-padding relative overflow-hidden bg-white">
+      <section className="section-padding relative overflow-hidden bg-[#F7F5F0]">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
@@ -243,7 +243,7 @@ export default function XformsPageClient() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: idx * 0.08 }}
-                  className="bg-[#F7F5F0] rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center text-center group cursor-pointer"
+                  className="bg-white rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center text-center group cursor-pointer"
                 >
                   <div className="w-10 h-10 rounded-xl bg-white border border-black/5 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">
                     <IconComp size={18} />
@@ -304,7 +304,7 @@ export default function XformsPageClient() {
       </section>
 
       {/* 4. LIVE INTERACTIVE FORM WIDGET */}
-      <section id="calculator" className="section-padding relative overflow-hidden bg-white">
+      <section id="calculator" className="section-padding relative overflow-hidden bg-[#F7F5F0]">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
@@ -319,7 +319,7 @@ export default function XformsPageClient() {
           </div>
 
           {/* Interactive Form Widget */}
-          <div className="max-w-xl mx-auto bg-[#F7F5F0] border border-black/5 rounded-3xl p-6 sm:p-8 shadow-sm">
+          <div className="max-w-xl mx-auto bg-white border border-black/5 rounded-3xl p-6 sm:p-8 shadow-sm">
             
             {/* Progress bar */}
             <div className="w-full bg-slate-200 h-1.5 rounded-full mb-8 overflow-hidden">
@@ -455,7 +455,7 @@ export default function XformsPageClient() {
                     <p className="text-xs text-slate-500 font-sans">Based on your parameters and budget filters.</p>
                   </div>
 
-                  <div className="bg-white rounded-2xl border border-black/5 p-5 text-left space-y-3.5 max-w-sm mx-auto shadow-inner">
+                  <div className="bg-[#F7F5F0] rounded-2xl border border-black/5 p-5 text-left space-y-3.5 max-w-sm mx-auto shadow-inner">
                     <div className="flex justify-between items-center text-xs border-b border-black/5 pb-2">
                       <span className="text-slate-500 font-sans">CRM Target:</span>
                       <strong className="text-[#191919] font-sans font-bold">{currentCrm}</strong>

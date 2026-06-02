@@ -96,7 +96,7 @@ export default function JoinPageClient() {
       </section>
 
       {/* Open Positions */}
-      <section id="openings" className="section-padding bg-white relative">
+      <section id="openings" className="section-padding bg-[#F7F5F0] relative">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom">
           <div className="text-center mb-14">
@@ -109,7 +109,7 @@ export default function JoinPageClient() {
             {openPositions.map((pos) => (
               <div 
                 key={pos.title}
-                className="bg-[#F7F5F0] rounded-2xl p-6 border border-black/5 flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
+                className="bg-white rounded-2xl p-6 border border-black/5 flex flex-col justify-between hover:shadow-md transition-shadow duration-300"
               >
                 <div>
                   <h3 className="font-sans font-bold text-base sm:text-lg text-[#191919] mb-3 leading-snug">

@@ -105,7 +105,7 @@ export default function AboutPageClient() {
       </section>
 
       {/* Who We Are */}
-      <section className="section-padding bg-white relative">
+      <section className="section-padding bg-[#F7F5F0] relative">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom">
           
@@ -140,7 +140,7 @@ export default function AboutPageClient() {
                   ].map((item) => (
                     <div 
                       key={item.text}
-                      className="bg-[#F7F5F0] rounded-r-2xl rounded-l-md border-l-[3.5px] border-[#191919] px-5 py-4 flex items-center gap-3 hover:bg-slate-50 hover:shadow-sm transition-all duration-300"
+                      className="bg-white rounded-r-2xl rounded-l-md border-l-[3.5px] border-[#191919] px-5 py-4 flex items-center gap-3 hover:bg-slate-50 hover:shadow-sm transition-all duration-300"
                     >
                       <item.icon size={18} className="text-[#191919] flex-shrink-0" />
                       <span className="font-sans font-bold text-sm sm:text-base text-[#191919]">{item.text}</span>
@@ -164,7 +164,7 @@ export default function AboutPageClient() {
                   ].map((item) => (
                     <div 
                       key={item.text}
-                      className="bg-[#F7F5F0] rounded-r-2xl rounded-l-md border-l-[3.5px] border-[#191919] px-5 py-4 flex items-center gap-3 hover:bg-slate-50 hover:shadow-sm transition-all duration-300"
+                      className="bg-white rounded-r-2xl rounded-l-md border-l-[3.5px] border-[#191919] px-5 py-4 flex items-center gap-3 hover:bg-slate-50 hover:shadow-sm transition-all duration-300"
                     >
                       <item.icon size={18} className="text-[#191919] flex-shrink-0" />
                       <span className="font-sans font-bold text-sm sm:text-base text-[#191919]">{item.text}</span>
@@ -205,7 +205,7 @@ export default function AboutPageClient() {
                   ].map((product) => (
                     <div 
                       key={product.name}
-                      className={`bg-[#F7F5F0] rounded-r-2xl rounded-l-md border-l-[3.5px] ${product.color} p-6 hover:bg-slate-50 hover:shadow-sm transition-all duration-300`}
+                      className={`bg-white rounded-r-2xl rounded-l-md border-l-[3.5px] ${product.color} p-6 hover:bg-slate-50 hover:shadow-sm transition-all duration-300`}
                     >
                       <h4 className="font-syne font-bold text-lg text-[#191919] mb-1.5">{product.name}</h4>
                       <p className="text-xs sm:text-sm text-[#565656] font-sans leading-relaxed">{product.desc}</p>

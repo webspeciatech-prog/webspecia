@@ -297,7 +297,7 @@ export default function WhatsAppPageClient() {
       </section>
 
       {/* 2. WHY WHATSAPP STATS */}
-      <section className="section-padding relative overflow-hidden bg-white">
+      <section className="section-padding relative overflow-hidden bg-[#F7F5F0]">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
@@ -319,7 +319,7 @@ export default function WhatsAppPageClient() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.08 }}
-                className="bg-[#F7F5F0] rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center text-center cursor-default group"
+                className="bg-white rounded-2xl border border-black/5 p-6 hover:shadow-md transition-all duration-300 flex flex-col items-center justify-center text-center cursor-default group"
               >
                 <div className="font-syne font-bold text-4xl sm:text-5xl text-[#191919] mb-2 group-hover:scale-105 transition-transform duration-200">
                   {stat.value}
@@ -424,7 +424,7 @@ export default function WhatsAppPageClient() {
       </section>
 
       {/* 4. ECOMMERCE ON WHATSAPP SIMPLIFIED */}
-      <section className="section-padding relative overflow-hidden bg-white">
+      <section className="section-padding relative overflow-hidden bg-[#F7F5F0]">
         <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         
         <div className="container-custom relative z-10">
