@@ -72,11 +72,11 @@ const footerSections: Record<string, FooterLink[]> = {
 };
 
 const socials = [
-  { icon: FacebookIcon, href: '#', label: 'Facebook' },
-  { icon: YoutubeIcon,  href: '#', label: 'YouTube'  },
-  { icon: InstagramIcon,href: '#', label: 'Instagram'},
-  { icon: LinkedinIcon, href: '#', label: 'LinkedIn' },
-  { icon: WhatsAppIcon, href: '#', label: 'WhatsApp' },
+  { icon: FacebookIcon, href: 'https://www.facebook.com/webspecia.in/', label: 'Facebook' },
+  { icon: YoutubeIcon,  href: 'https://www.youtube.com/webspecia', label: 'YouTube'  },
+  { icon: InstagramIcon,href: 'https://www.instagram.com/web_specia', label: 'Instagram'},
+  { icon: LinkedinIcon, href: 'https://www.linkedin.com/company/webspecia/posts/?feedView=all', label: 'LinkedIn' },
+  { icon: WhatsAppIcon, href: 'https://api.whatsapp.com/send/?phone=916206372640&text&type=phone_number&app_absent=0', label: 'WhatsApp' },
 ];
 
 export default function Footer() {
@@ -102,6 +102,8 @@ export default function Footer() {
                   key={label}
                   href={href}
                   aria-label={label}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   whileHover={{ scale: 1.1, backgroundColor: 'rgba(255,255,255,0.2)' }}
                   whileTap={{ scale: 0.95 }}
                   className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white transition-colors duration-200 cursor-pointer"
@@ -165,7 +167,12 @@ export default function Footer() {
             {/* App download badges */}
             <div className="flex flex-col sm:flex-row gap-2 mt-6">
               {/* App Store Badge */}
-              <a href="#" className="flex items-center gap-2 bg-[#111] border border-white/10 px-3 py-1.5 rounded-lg hover:bg-white/10 hover:border-white/20 transition-all duration-200 w-fit">
+              <a
+                href="https://apps.apple.com/au/app/chatbot-live-chat/id1627218767"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-[#111] border border-white/10 px-3 py-1.5 rounded-lg hover:bg-white/10 hover:border-white/20 transition-all duration-200 w-fit"
+              >
                 <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white">
                   <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 4.17c.66-.81 1.11-1.93.99-3.06-1 .04-2.18.66-2.9 1.5-.63.72-1.18 1.87-1.03 2.97 1.11.09 2.23-.59 2.94-1.41z"/>
                 </svg>
@@ -176,7 +183,12 @@ export default function Footer() {
               </a>
 
               {/* Google Play Badge */}
-              <a href="#" className="flex items-center gap-2 bg-[#111] border border-white/10 px-3 py-1.5 rounded-lg hover:bg-white/10 hover:border-white/20 transition-all duration-200 w-fit">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.dfktv2.chatbot&pli=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-[#111] border border-white/10 px-3 py-1.5 rounded-lg hover:bg-white/10 hover:border-white/20 transition-all duration-200 w-fit"
+              >
                 <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white">
                   <path d="M3 5.277c0-.987 1.076-1.594 1.923-1.085l14.73 8.84c.81.487.81 1.66 0 2.148L4.923 24.02C4.076 24.529 3 23.922 3 22.936V5.277z" />
                 </svg>

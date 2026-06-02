@@ -175,12 +175,12 @@ export default function ServerTrackingPageClient() {
         <div className="absolute -top-40 right-0 w-[600px] h-[600px] bg-indigo-500/5 rounded-full blur-[140px] pointer-events-none" />
         
         <div className="container-custom relative z-10">
-          <div className="max-w-3xl text-left">
+          <div className="max-w-4xl text-left">
             <div className="mb-6">
               <Badge color="violet"><Server size={12} className="inline mr-1.5" /> Server-Side Tracking</Badge>
             </div>
             
-            <h1 className="font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[#191919] mb-6 leading-[1.05] tracking-tight">
+            <h1 className="font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-6xl xl:text-7xl text-[#191919] mb-6 leading-[1.05] tracking-tight">
               Stop losing 40% of your data.
             </h1>
             
@@ -337,14 +337,15 @@ export default function ServerTrackingPageClient() {
       </section>
 
       {/* 4. WHY YOU SHOULD HIRE A PRO */}
-      <section className="section-padding bg-[#0A192F] text-white relative">
+      <section className="section-padding bg-white text-[#191919] relative">
+        <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <Badge color="violet">Expert Services</Badge>
-            <h2 className="font-sans font-bold text-3xl sm:text-4xl text-white mt-4 mb-3">
+            <h2 className="font-sans font-bold text-3xl sm:text-4xl text-[#191919] mt-4 mb-3">
               Why You Should Hire a Pro for Server-Side Tracking
             </h2>
-            <p className="text-slate-300 text-sm sm:text-base font-sans">
+            <p className="text-[#565656] text-sm sm:text-base font-sans">
               Getting it wrong doesn't just mean bad data — it can break your marketing. Here's why professionals are worth it.
             </p>
           </div>
@@ -355,16 +356,16 @@ export default function ServerTrackingPageClient() {
               return (
                 <div
                   key={reason.title}
-                  className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition-all duration-300 flex flex-col justify-between w-[280px] sm:w-auto flex-shrink-0 sm:flex-shrink snap-start"
+                  className="bg-[#F7F5F0] border border-black/5 rounded-2xl p-5 hover:shadow-md transition-all duration-300 flex flex-col justify-between w-[280px] sm:w-auto flex-shrink-0 sm:flex-shrink snap-start group"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-purple-300 mb-4">
+                    <div className="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">
                       <IconComp size={18} />
                     </div>
-                    <h3 className="font-syne font-bold text-sm sm:text-base text-white mb-2 leading-tight">
+                    <h3 className="font-sans font-bold text-sm sm:text-base text-[#191919] mb-2 leading-tight">
                       {reason.title}
                     </h3>
-                    <p className="text-slate-400 text-xs sm:text-sm font-sans leading-relaxed">
+                    <p className="text-[#565656] text-xs sm:text-sm font-sans leading-relaxed">
                       {reason.desc}
                     </p>
                   </div>
@@ -374,7 +375,7 @@ export default function ServerTrackingPageClient() {
           </div>
 
           <div className="flex flex-col items-center gap-4">
-            <p className="text-xs sm:text-sm text-slate-300 font-sans">Want clean, accurate tracking across your stack?</p>
+            <p className="text-xs sm:text-sm text-[#565656] font-sans">Want clean, accurate tracking across your stack?</p>
             <Link href="/book-strategy-call" className="btn-primary py-3.5 px-8 text-sm">
               Book a Free Strategy Session
             </Link>

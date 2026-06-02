@@ -48,13 +48,17 @@ export default function JoinPageClient() {
         <div className="absolute inset-0 grid-bg opacity-30" />
         <div className="absolute -top-20 right-1/4 w-96 h-96 bg-purple-500/5 rounded-full blur-[120px] pointer-events-none" />
         <div className="container-custom relative z-10">
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-3xl">
+          <motion.div 
+            initial={{ opacity: 0, y: 30 }} 
+            animate={{ opacity: 1, y: 0 }} 
+            transition={{ duration: 0.7 }} 
+            className="max-w-4xl mx-auto text-center flex flex-col items-center"
+          >
             <div className="mb-6"><Badge color="green">We're Hiring </Badge></div>
-            <h1 className="font-sans font-bold text-[7.6vw] xs:text-[7vw] sm:text-5xl md:text-6xl text-[#191919] mb-5 leading-[1.2]">
-              <span className="block whitespace-nowrap">Build the future of</span>
-              <span className="block whitespace-nowrap">AI-powered marketing.</span>
+            <h1 className="font-sans font-bold text-[7.6vw] xs:text-[7vw] sm:text-4xl md:text-5xl lg:text-6xl text-[#191919] mb-5 leading-[1.2]">
+              Build the future of AI-powered marketing.
             </h1>
-            <p className="text-[#565656] text-lg leading-relaxed font-sans mb-8">
+            <p className="text-[#565656] text-lg leading-relaxed font-sans mb-8 max-w-2xl">
               Join a team that's redefining what a marketing agency can do. We move fast, think big, and celebrate results. If you're ready to grow your career — you belong here.
             </p>
             <a href="#openings" className="btn-primary text-base py-3.5 px-7">
