@@ -36,12 +36,12 @@ export default function CTABanner() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-              <Link
-                href="/book-strategy-call"
+              <a
+                href="https://scan.webspecia.in/"
                 className="btn-primary text-base py-4 px-9"
               >
                 Scan My Website Free
-              </Link>
+              </a>
             </motion.div>
 
             <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>

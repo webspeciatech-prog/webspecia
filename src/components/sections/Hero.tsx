@@ -59,9 +59,9 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
               className="flex flex-wrap gap-4 items-center pt-2"
             >
-              <Link href="/book-strategy-call" className="btn-primary text-sm py-3.5 px-8 font-semibold flex items-center gap-1 group">
+              <a href="https://scan.webspecia.in/" className="btn-primary text-sm py-3.5 px-8 font-semibold flex items-center gap-1 group">
                 Scan My Website Free <span className="inline-block transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
-              </Link>
+              </a>
               <Link href="/book-strategy-call" className="btn-secondary text-sm py-3.5 px-8 font-semibold flex items-center gap-1 group">
                 Book Strategy Call <span className="inline-block transition-transform duration-200 group-hover:translate-x-0.5">→</span>
               </Link>

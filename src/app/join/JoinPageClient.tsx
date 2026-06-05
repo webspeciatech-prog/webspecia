@@ -97,7 +97,6 @@ export default function JoinPageClient() {
 
       {/* Open Positions */}
       <section id="openings" className="section-padding bg-[#F7F5F0] relative">
-        <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom">
           <div className="text-center mb-14">
             <Badge color="violet">Current Openings</Badge>
@@ -152,7 +151,6 @@ export default function JoinPageClient() {
 
       {/* Application Form */}
       <section id="apply" className="section-padding bg-[#F7F5F0] relative">
-        <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom max-w-2xl">
           <div className="text-center mb-10">
             <Badge color="cyan">Application Form</Badge>

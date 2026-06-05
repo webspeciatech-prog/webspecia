@@ -106,7 +106,6 @@ export default function AboutPageClient() {
 
       {/* Who We Are */}
       <section className="section-padding bg-[#F7F5F0] relative">
-        <div className="absolute inset-x-0 top-0 h-px bg-black/5" />
         <div className="container-custom">
           
           <div className="text-center max-w-3xl mx-auto mb-16">
